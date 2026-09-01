@@ -1,0 +1,92 @@
+[gd_scene format=4 uid="uid://e608ityrhogb"]
+
+[ext_resource type="TileSet" uid="uid://b1d810v342n44" path="res://tiles/terrain.tres" id="1_r0dbu"]
+[ext_resource type="PackedScene" uid="uid://cdwl6ta307l4q" path="res://entities/player.tscn" id="2_1kxs0"]
+[ext_resource type="TileSet" uid="uid://dk62r8l3b6sb5" path="res://tiles/decoration.tres" id="3_3xpsu"]
+[ext_resource type="Texture2D" uid="uid://bpvnxx0sj72nj" path="res://sprites/Seasonal Tilesets/3 - Tropics/Background parts/5 - Sky_color.png" id="4_togep"]
+[ext_resource type="Texture2D" uid="uid://blvryhcsaexfr" path="res://sprites/Seasonal Tilesets/3 - Tropics/Background parts/4 - Background_clouds.png" id="5_0bmhg"]
+[ext_resource type="Texture2D" uid="uid://bbafte1x2b686" path="res://sprites/Seasonal Tilesets/3 - Tropics/Background parts/3 - Floating_clouds.png" id="6_kir3k"]
+[ext_resource type="Texture2D" uid="uid://bxwhdxrtxpvi6" path="res://sprites/Seasonal Tilesets/3 - Tropics/Background parts/1 - Waters_version_1.png" id="7_254h6"]
+[ext_resource type="Texture2D" uid="uid://kulltfd15hbs" path="res://sprites/Seasonal Tilesets/3 - Tropics/Background parts/2 - Waters_version_2.png" id="8_ysc8l"]
+[ext_resource type="PackedScene" uid="uid://b2ivj4dyhq64n" path="res://entities/camera_2d.tscn" id="9_cam"]
+[ext_resource type="TileSet" uid="uid://drihob5p14dg8" path="res://utils/fakeTerrain.tres" id="10_fake"]
+[ext_resource type="PackedScene" uid="uid://cqojyqevby44h" path="res://entities/level_end.tscn" id="11_end"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ji530"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_254h6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ysc8l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Tropics" type="Node2D" unique_id=1048628560]
+
+[node name="player" parent="." unique_id=875159126 instance=ExtResource("2_1kxs0")]
+position = Vector2(37, 7)
+
+[node name="Camera2D" parent="." unique_id=711657906 instance=ExtResource("9_cam")]
+limit_top = 0
+limit_right = 896
+
+[node name="Terrain" type="TileMapLayer" parent="." unique_id=1783952238]
+tile_map_data = PackedByteArray("AAAAAAsAAQACAAMAAAABAAsAAQACAAMAAAACAAsAAQACAAMAAAADAAsAAQACAAMAAAAEAAsAAQACAAMAAAAFAAsAAQACAAMAAAAGAAsAAQACAAMAAAAHAAsAAQACAAMAAAAIAAsAAQACAAMAAAAJAAsAAQACAAMAAAAKAAsAAQACAAMAAAALAAsAAQACAAMAAAAMAAsAAQACAAMAAAANAAsAAQACAAMAAAAOAAsAAQACAAMAAAAAAAoAAQALAAIAAAAAAAkAAQALAAIAAAAAAAgAAQALAAIAAAAAAAcAAQALAAIAAAAAAAYAAQALAAIAAAAAAAUAAQALAAIAAAAAAAQAAQALAAIAAAAAAAMAAQALAAIAAAAAAAIAAQALAAIAAAAAAAEAAQALAAIAAAAAAAAAAQALAAEAAAASAAsAAQACAAMAAAATAAsAAQACAAMAAAAUAAsAAQACAAMAAAAVAAsAAQACAAMAAAAWAAsAAQACAAMAAAAXAAsAAQACAAMAAAAYAAsAAQACAAMAAAAZAAsAAQACAAMAAAAaAAsAAQACAAMAAAAbAAsAAQACAAMAAAAcAAsAAQACAAMAAAAdAAsAAQACAAMAAAAeAAsAAQACAAMAAAAfAAsAAQACAAMAAAAgAAsAAQACAAMAAAAhAAsAAQACAAMAAAAiAAsAAQACAAMAAAAkAAsAAQACAAMAAAAlAAsAAQACAAMAAAAmAAsAAQACAAMAAAAnAAsAAQACAAMAAAACAAkAAQAEAAEAAAADAAkAAQAEAAEAAAAEAAkAAQAEAAEAAAAHAAkAAQAPAAMAAAAIAAkAAQAPAAMAAAAJAAkAAQAPAAMAAAAjAAsAAQACAAMAAAAyAAsAAQACAAMAAAAqAAsAAQACAAMAAAArAAsAAQACAAMAAAAsAAsAAQACAAMAAAAtAAsAAQACAAMAAAAuAAsAAQACAAMAAAAvAAsAAQACAAMAAAAwAAsAAQACAAMAAAAxAAsAAQACAAMAAAAzAAsAAQACAAMAAAA0AAsAAQACAAMAAAA1AAsAAQACAAMAAAA2AAsAAQACAAMAAAA3AAsAAQACAAMAAAAPAP3/AQAEAAEAAAAPAAEAAQAEAAEAAAAPAAUAAQAEAAEAAAAPAAkAAQAEAAEAAAAQAP3/AQAEAAEAAAAQAAEAAQAEAAEAAAAQAAUAAQAEAAEAAAAQAAkAAQAEAAEAAAARAP3/AQAEAAEAAAARAAEAAQAEAAEAAAARAAUAAQAEAAEAAAARAAkAAQAEAAEAAAAPAPn/AQAEAAEAAAAQAPn/AQAEAAEAAAARAPn/AQAEAAEAAAAUAPv/AQAEAAEAAAAUAP//AQAEAAEAAAAUAAMAAQAEAAEAAAAUAAcAAQAEAAEAAAAVAPv/AQAEAAEAAAAVAP//AQAEAAEAAAAVAAMAAQAEAAEAAAAVAAcAAQAEAAEAAAAWAPv/AQAEAAEAAAAWAP//AQAEAAEAAAAWAAMAAQAEAAEAAAAWAAcAAQAEAAEAAAAPAPb/AQADAAEAAAAQAPb/AQAEAAEAAAARAPb/AQAEAAEAAAASAPb/AQAEAAEAAAATAPb/AQAEAAEAAAAUAPb/AQAEAAEAAAAVAPb/AQAEAAEAAAAWAPb/AQAFAAEAAAA4AAAAAQALAAEAAAA4AAEAAQALAAIAAAA4AAIAAQALAAIAAAA4AAMAAQALAAIAAAA4AAQAAQALAAIAAAA4AAUAAQALAAIAAAA4AAYAAQALAAIAAAA4AAcAAQALAAIAAAA4AAgAAQALAAIAAAA4AAkAAQALAAIAAAA4AAoAAQALAAIAAAA4AAsAAQACAAMAAAAkABEAAAAEAAgAAAAlABEAAAAEAAgAAAAmABEAAAAEAAgAAAAnABEAAAAEAAgAAAAoABEAAAAEAAgAAAApABEAAAAEAAgAAAAqABEAAAAEAAgAAAArABEAAAAEAAgAAAAsABEAAAAEAAgAAAAtABEAAAAEAAgAAAAuABEAAAAEAAgAAAAvABEAAAAEAAgAAAAwABEAAAAEAAgAAAAxABEAAAAEAAgAAAAyABEAAAAEAAgAAAAzABEAAAAEAAgAAAA0ABEAAAAEAAgAAAA1ABEAAAAEAAgAAAA2ABEAAAAEAAgAAAA3ABEAAAAEAAgAAAAlAAwAAAAEAAgAAAAlAA0AAAAEAAgAAAAlAA4AAAAEAAgAAAAlAA8AAAAEAAgAAAAlABAAAAAEAAgAAAAqAAwAAAAEAAgAAAAnAAwAAAAEAAgAAAA=")
+tile_set = ExtResource("1_r0dbu")
+
+[node name="terrenoFalso" type="TileMapLayer" parent="." unique_id=1694618912]
+z_index = 2
+tile_set = ExtResource("10_fake")
+
+[node name="Decoration" type="TileMapLayer" parent="." unique_id=41797890]
+tile_map_data = PackedByteArray("AAAAAAsAAwAMAAUAAAAAAAwAAwAMAAYAAAABAAsAAwAMAAUAAAABAAwAAwAMAAYAAAACAAsAAwAMAAUAAAACAAwAAwAMAAYAAAADAAsAAwAMAAUAAAADAAwAAwAMAAYAAAAEAAsAAwAMAAUAAAAEAAwAAwAMAAYAAAAFAAsAAwAMAAUAAAAFAAwAAwAMAAYAAAAGAAsAAwAMAAUAAAAGAAwAAwAMAAYAAAAHAAsAAwAMAAUAAAAHAAwAAwAMAAYAAAAIAAsAAwAMAAUAAAAIAAwAAwAMAAYAAAAJAAsAAwAMAAUAAAAJAAwAAwAMAAYAAAAKAAsAAwAMAAUAAAAKAAwAAwAMAAYAAAALAAsAAwAMAAUAAAALAAwAAwAMAAYAAAAMAAsAAwAMAAUAAAAMAAwAAwAMAAYAAAANAAsAAwAMAAUAAAANAAwAAwAMAAYAAAAOAAsAAwAMAAUAAAAOAAwAAwAMAAYAAAAPAAsAAwAMAAUAAAAPAAwAAwAMAAYAAAAQAAsAAwAMAAUAAAAQAAwAAwAMAAYAAAARAAsAAwAMAAUAAAARAAwAAwAMAAYAAAASAAsAAwAMAAUAAAASAAwAAwAMAAYAAAATAAsAAwAMAAUAAAATAAwAAwAMAAYAAAAUAAsAAwAMAAUAAAAUAAwAAwAMAAYAAAAVAAsAAwAMAAUAAAAVAAwAAwAMAAYAAAAWAAsAAwAMAAUAAAAWAAwAAwAMAAYAAAAXAAsAAwAMAAUAAAAXAAwAAwAMAAYAAAAYAAsAAwAMAAUAAAAYAAwAAwAMAAYAAAAZAAsAAwAMAAUAAAAZAAwAAwAMAAYAAAAaAAsAAwAMAAUAAAAaAAwAAwAMAAYAAAAbAAsAAwAMAAUAAAAbAAwAAwAMAAYAAAAcAAsAAwAMAAUAAAAcAAwAAwAMAAYAAAAdAAsAAwAMAAUAAAAdAAwAAwAMAAYAAAAeAAsAAwAMAAUAAAAeAAwAAwAMAAYAAAAfAAsAAwAMAAUAAAAfAAwAAwAMAAYAAAAgAAsAAwAMAAUAAAAgAAwAAwAMAAYAAAAhAAsAAwAMAAUAAAAhAAwAAwAMAAYAAAAiAAsAAwAMAAUAAAAiAAwAAwAMAAYAAAAjAAsAAwAMAAUAAAAjAAwAAwAMAAYAAAAkAAsAAwAMAAUAAAAkAAwAAwAMAAYAAAAlAAsAAwAMAAUAAAAlAAwAAwAMAAYAAAAmAAsAAwAMAAUAAAAmAAwAAwAMAAYAAAAnAAsAAwAMAAUAAAAnAAwAAwAMAAYAAAALAAkAAwABAAEAAAAWAAkAAwABAAEAAAAYAAkAAwABAAEAAAA2AAoAAAADAAUAAAAyAAgABAAAAAAAAAAuAAoAAAADAAUAAAAfAAkAAwABAAEAAAAgAAkAAwABAAEAAAAhAAkAAwABAAEAAAAiAAkAAwABAAEAAAAjAAkAAwABAAEAAAAkAAkAAwABAAEAAAAlAAkAAwABAAEAAAAmAAkAAwABAAEAAAA=")
+tile_set = ExtResource("3_3xpsu")
+
+[node name="levelEnd" parent="." unique_id=1361400867 instance=ExtResource("11_end")]
+position = Vector2(786, 143)
+next_level = "res://scene/winter.tscn"
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1912932664]
+
+[node name="ParallaxLayer-5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1792681687]
+texture_repeat = 2
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer-5" unique_id=901378510]
+texture = ExtResource("4_togep")
+centered = false
+
+[node name="ParallaxLayer-4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=464341535]
+texture_repeat = 2
+motion_scale = Vector2(0.1, 0.05)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer-4" unique_id=1577066024]
+texture = ExtResource("5_0bmhg")
+centered = false
+
+[node name="ParallaxLayer-3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1654140297]
+texture_repeat = 2
+motion_scale = Vector2(0.2, 0.1)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer-3" unique_id=100461920]
+texture = ExtResource("6_kir3k")
+centered = false
+
+[node name="ParallaxLayer-2-Water" type="ParallaxLayer" parent="ParallaxBackground" unique_id=301564748]
+texture_repeat = 2
+motion_scale = Vector2(0.3, 0.15)
+motion_mirroring = Vector2(288, 0)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ParallaxBackground/ParallaxLayer-2-Water" unique_id=1524787543]
+texture_repeat = 2
+sprite_frames = SubResource("SpriteFrames_ji530")
+autoplay = "default"
+centered = false

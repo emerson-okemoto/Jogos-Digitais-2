@@ -1,0 +1,58 @@
+[gd_resource type="TileSet" format=3 uid="uid://drihob5p14dg8"]
+
+[ext_resource type="Texture2D" uid="uid://cn61jkbxx3uih" path="res://sprites/Seasonal Tilesets/1 - Grassland/Terrain (16 x 16).png" id="1_udkip"]
+[ext_resource type="Texture2D" uid="uid://blen30hko6d56" path="res://sprites/Seasonal Tilesets/3 - Tropics/Terrain (16 x 16).png" id="2_selcm"]
+[ext_resource type="Texture2D" uid="uid://b5ycy3l2hm1av" path="res://sprites/Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="3_8t5ty"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fake1"]
+resource_name = "Grassland"
+texture = ExtResource("1_udkip")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fake2"]
+resource_name = "Tropics"
+texture = ExtResource("2_selcm")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fake3"]
+resource_name = "Autumn"
+texture = ExtResource("3_8t5ty")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_fake1")
+sources/1 = SubResource("TileSetAtlasSource_fake2")
+sources/2 = SubResource("TileSetAtlasSource_fake3")
