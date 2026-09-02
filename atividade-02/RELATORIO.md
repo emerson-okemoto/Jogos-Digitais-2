@@ -29,7 +29,17 @@ Tema: cenário de inverno, com montanhas, neve e partículas. O jogador percorre
 
 Os valores foram organizados do fundo mais distante para os elementos mais próximos. A lógica adotada é que as camadas distantes se movimentem menos e as camadas próximas acompanhem mais a câmera, criando a percepção de profundidade.
 
-### Forest
+### Game (Grassland)
+
+| Camada | Scale X | Scale Y |
+|---|---:|---:|
+| ParallaxLayer-5 | 0.1 | 0.1 |
+| ParallaxLayer-4 | 0.2 | 0.2 |
+| ParallaxLayer-3 | 0.3 | 0.3 |
+| ParallaxLayer-2 | 0.4 | 0.4 |
+| ParallaxLayer-1 | 0.5 | 0.5 |
+
+### Forest (Autumn Forest)
 
 | Camada | Scale X | Scale Y |
 |---|---:|---:|
@@ -57,7 +67,7 @@ Os valores foram organizados do fundo mais distante para os elementos mais próx
 | ParallaxLayer-2 | 0.2 | 0.1 |
 | ParallaxLayer-1 | 0.3 | 0.15 |
 
-Em Forest, as escalas crescem de 0.1 até 0.6 nos dois eixos, produzindo uma separação clara entre os planos. Em Tropics e Winter, o eixo Y foi reduzido pela metade em relação ao X nas camadas móveis. Pelo estado final do projeto, esse é o ajuste para tornar o movimento vertical mais controlado. A cena Game não possui ParallaxBackground configurado.
+Em Grassland e Autumn Forest, as escalas crescem de 0.1 até 0.6 nos dois eixos, produzindo uma separação clara entre os planos. Em Tropics e Winter, o eixo Y foi reduzido pela metade em relação ao X nas camadas móveis. Esse ajuste foi feito para tornar o movimento vertical mais controlado.
 
 ## 3. Área secreta
 
