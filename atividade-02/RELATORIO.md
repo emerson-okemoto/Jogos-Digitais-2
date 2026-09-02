@@ -84,3 +84,9 @@ Se a câmera fosse filha do personagem, a configuração seria mais simples e o 
 A transição foi implementada como uma entidade reutilizável chamada `levelEnd`. Ela é uma `Area2D` com `CollisionShape2D` e utiliza um único script. O destino é definido pela variável exportada `next_level`, configurada em cada instância da cena, sem duplicar o script para cada fase.
 
 A sequência principal configurada é Game para Forest, Forest para Tropics e Tropics para Winter. Em Winter existem dois `levelEnd`: um aponta para Tropics e outro retorna para Secret. 
+
+## 6. O que travou e como foi depurado
+
+Durante o desenvolvimento, tive dificuldade principalmente na configuração do efeito de parallax e no funcionamento da câmera. No início, o movimento das camadas do fundo não estava ficando como eu esperava, e a câmera também não acompanhava o personagem de forma adequada em algumas partes do cenário.
+
+Para tentar resolver esses problemas, revisei as configurações do projeto e procurei tutoriais em vídeo na internet sobre parallax e câmera no Godot.
