@@ -56,7 +56,7 @@ sources/0 = SubResource("TileSetAtlasSource_t555a")
 [node name="winter" type="Node2D" unique_id=151294007]
 
 [node name="player" parent="." unique_id=726727531 instance=ExtResource("1_x86y6")]
-position = Vector2(48, 144)
+position = Vector2(48, 84)
 
 [node name="Camera2D" parent="." unique_id=711657906 instance=ExtResource("6_cam")]
 limit_right = 1152

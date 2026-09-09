@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://diq8oicovp0n1"]
+
+[ext_resource type="PackedScene" uid="uid://cakcnxapuge3v" path="res://entities/player_gordon.tscn" id="1_qy5la"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ji530"]
+size = Vector2(871, 36)
+
+[node name="test_gordon" type="Node2D" unique_id=1999888587]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=977842998]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1985419568]
+position = Vector2(443, 162)
+shape = SubResource("RectangleShape2D_ji530")
+
+[node name="CharacterBody2D-Gordon" parent="." unique_id=356408289 instance=ExtResource("1_qy5la")]
+position = Vector2(35, 15)

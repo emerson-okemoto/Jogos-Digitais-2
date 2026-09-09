@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://2qlunms2u68l"]
+
+[ext_resource type="PackedScene" uid="uid://cdwl6ta307l4q" path="res://entities/player_penguin.tscn" id="1_twbm4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ji530"]
+size = Vector2(327, 44)
+
+[node name="Node2D" type="Node2D" unique_id=1657855783]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1210100922]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=977106468]
+position = Vector2(141.5, 194)
+shape = SubResource("RectangleShape2D_ji530")
+
+[node name="player" parent="." unique_id=726727531 instance=ExtResource("1_twbm4")]
